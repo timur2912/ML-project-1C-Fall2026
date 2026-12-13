@@ -1,0 +1,266 @@
+{
+  "250": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.06,
+      "tool_seq_acc": 0.64,
+      "valid_call_rate": 0.9747899159663865,
+      "calc_when_needed": 0.6571428571428571,
+      "finished_rate": 1.0,
+      "avg_turns": 2.54,
+      "avg_gen_tokens": 431.36
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 0.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 0.75,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 46.25
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 0.25,
+        "tool_seq_acc": 0.5,
+        "valid_call_rate": 0.5,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 108.0
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.047619047619047616,
+        "tool_seq_acc": 0.6190476190476191,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": 0.6571428571428571,
+        "finished_rate": 1.0,
+        "avg_turns": 2.642857142857143,
+        "avg_gen_tokens": 498.8333333333333
+      }
+    }
+  },
+  "500": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.16,
+      "tool_seq_acc": 0.62,
+      "valid_call_rate": 1.0,
+      "calc_when_needed": 0.5428571428571428,
+      "finished_rate": 1.0,
+      "avg_turns": 2.4,
+      "avg_gen_tokens": 411.52
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 0.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 29.0
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 0.0,
+        "tool_seq_acc": 0.75,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 1.75,
+        "avg_gen_tokens": 37.5
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.19047619047619047,
+        "tool_seq_acc": 0.5714285714285714,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": 0.5428571428571428,
+        "finished_rate": 1.0,
+        "avg_turns": 2.5,
+        "avg_gen_tokens": 483.57142857142856
+      }
+    }
+  },
+  "750": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.26,
+      "tool_seq_acc": 0.58,
+      "valid_call_rate": 0.9818181818181818,
+      "calc_when_needed": 0.42857142857142855,
+      "finished_rate": 1.0,
+      "avg_turns": 2.32,
+      "avg_gen_tokens": 431.98
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 0.5,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 44.5
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 0.75,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 99.75
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.19047619047619047,
+        "tool_seq_acc": 0.5,
+        "valid_call_rate": 0.9803921568627451,
+        "calc_when_needed": 0.42857142857142855,
+        "finished_rate": 1.0,
+        "avg_turns": 2.380952380952381,
+        "avg_gen_tokens": 500.5238095238095
+      }
+    }
+  },
+  "1000": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.34,
+      "tool_seq_acc": 0.48,
+      "valid_call_rate": 0.9901960784313726,
+      "calc_when_needed": 0.2857142857142857,
+      "finished_rate": 1.0,
+      "avg_turns": 2.18,
+      "avg_gen_tokens": 416.84
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 0.75,
+        "tool_seq_acc": 0.75,
+        "valid_call_rate": 0.75,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 1.75,
+        "avg_gen_tokens": 225.25
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 0.75,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 104.75
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.2619047619047619,
+        "tool_seq_acc": 0.40476190476190477,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": 0.2857142857142857,
+        "finished_rate": 1.0,
+        "avg_turns": 2.238095238095238,
+        "avg_gen_tokens": 464.8095238095238
+      }
+    }
+  },
+  "1250": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.38,
+      "tool_seq_acc": 0.52,
+      "valid_call_rate": 1.0,
+      "calc_when_needed": 0.3142857142857143,
+      "finished_rate": 1.0,
+      "avg_turns": 2.22,
+      "avg_gen_tokens": 403.3
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 1.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 42.75
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 1.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 112.5
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.2619047619047619,
+        "tool_seq_acc": 0.42857142857142855,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": 0.3142857142857143,
+        "finished_rate": 1.0,
+        "avg_turns": 2.261904761904762,
+        "avg_gen_tokens": 465.3333333333333
+      }
+    }
+  },
+  "1500": {
+    "overall": {
+      "n": 50,
+      "answer_acc": 0.4,
+      "tool_seq_acc": 0.58,
+      "valid_call_rate": 1.0,
+      "calc_when_needed": 0.4,
+      "finished_rate": 1.0,
+      "avg_turns": 2.28,
+      "avg_gen_tokens": 409.44
+    },
+    "by_type": {
+      "calc": {
+        "n": 4,
+        "answer_acc": 1.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 42.75
+      },
+      "date": {
+        "n": 4,
+        "answer_acc": 1.0,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 112.5
+      },
+      "sum": {
+        "n": 42,
+        "answer_acc": 0.2857142857142857,
+        "tool_seq_acc": 0.5,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": 0.4,
+        "finished_rate": 1.0,
+        "avg_turns": 2.3333333333333335,
+        "avg_gen_tokens": 472.64285714285717
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "lora",
+  "config": {
+    "model": "models/Qwen2.5-1.5B-Instruct",
+    "adapter_path": "runs/20261205-001646-train/adapters",
+    "data": "data/test.jsonl",
+    "n_examples": 150,
+    "max_turns": 4,
+    "max_tokens": 512,
+    "decoding": "greedy"
+  },
+  "metrics": {
+    "overall": {
+      "n": 150,
+      "answer_acc": 0.37333333333333335,
+      "tool_seq_acc": 0.9466666666666667,
+      "valid_call_rate": 0.9873417721518988,
+      "calc_when_needed": 1.0,
+      "finished_rate": 1.0,
+      "avg_turns": 2.5733333333333333,
+      "avg_gen_tokens": 303.7866666666667
+    },
+    "by_type": {
+      "calc": {
+        "n": 36,
+        "answer_acc": 0.8333333333333334,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 57.72222222222222
+      },
+      "date": {
+        "n": 28,
+        "answer_acc": 0.9285714285714286,
+        "tool_seq_acc": 1.0,
+        "valid_call_rate": 1.0,
+        "calc_when_needed": null,
+        "finished_rate": 1.0,
+        "avg_turns": 2.0,
+        "avg_gen_tokens": 90.10714285714286
+      },
+      "sum": {
+        "n": 86,
+        "answer_acc": 0.0,
+        "tool_seq_acc": 0.9069767441860465,
+        "valid_call_rate": 0.9826589595375722,
+        "calc_when_needed": 1.0,
+        "finished_rate": 1.0,
+        "avg_turns": 3.0,
+        "avg_gen_tokens": 476.36046511627904
+      }
+    },
+    "elapsed_sec": 1794.3
+  },
+  "run_dir": "runs/20261205-005438-eval-lora"
+}

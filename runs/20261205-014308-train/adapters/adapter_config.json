@@ -1,0 +1,42 @@
+{
+    "adapter_path": "runs/20261205-014308-train/adapters",
+    "batch_size": 2,
+    "clear_cache_threshold": 0,
+    "config": "configs/lora_v2_qwen2.5_1.5b.yaml",
+    "data": "data_v2",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 1500,
+    "learning_rate": 0.0001,
+    "lora_parameters": {
+        "rank": 16,
+        "scale": 32.0,
+        "dropout": 0.05
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 2560,
+    "model": "models/Qwen2.5-1.5B-Instruct",
+    "num_layers": 16,
+    "optimizer": "adam",
+    "optimizer_config": {
+        "adam": {},
+        "adamw": {},
+        "muon": {},
+        "sgd": {},
+        "adafactor": {}
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 250,
+    "seed": 0,
+    "steps_per_eval": 100,
+    "steps_per_report": 10,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "trust_remote_code": false,
+    "val_batches": 25
+}

@@ -1,0 +1,26 @@
+# Iteration 2: explicit per-record selection, period_bounds tool, id-keyed unix_to_date.
+# More iterations than v1 (600): v1 saw ~0.2 epoch of unrolled examples.
+model: "models/Qwen2.5-1.5B-Instruct"
+train: true
+fine_tune_type: lora
+data: "data_v2"
+mask_prompt: true
+seed: 0
+
+num_layers: 16
+batch_size: 2
+iters: 1500
+learning_rate: 1.0e-4
+grad_checkpoint: true
+max_seq_length: 2560   # v2 trajectories: median ~1300 tokens, max ~2100
+
+val_batches: 25
+steps_per_report: 10
+steps_per_eval: 100
+save_every: 250
+adapter_path: "adapters"
+
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.05

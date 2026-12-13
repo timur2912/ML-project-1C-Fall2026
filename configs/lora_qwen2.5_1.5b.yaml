@@ -1,0 +1,26 @@
+# mlx_lm.lora config. Run via scripts/train.sh
+model: "models/Qwen2.5-1.5B-Instruct"   # local copy of Qwen/Qwen2.5-1.5B-Instruct
+train: true
+fine_tune_type: lora
+data: "data"            # train.jsonl / valid.jsonl (unrolled trajectories, chat+tools format)
+mask_prompt: true       # loss only on the last assistant message of each example
+seed: 0
+
+num_layers: 16
+batch_size: 2
+iters: 600
+learning_rate: 1.0e-4
+grad_checkpoint: true
+max_seq_length: 2048
+
+val_batches: 25
+steps_per_report: 10
+steps_per_eval: 50
+save_every: 100
+adapter_path: "adapters"   # overridden by scripts/train.sh to runs/<id>/adapters
+
+lora_parameters:
+  rank: 16
+  scale: 32.0             # alpha; effective scaling = scale / rank
+  dropout: 0.05
+  # keys omitted: mlx-lm default = all linear layers (attention + MLP) in the last num_layers blocks

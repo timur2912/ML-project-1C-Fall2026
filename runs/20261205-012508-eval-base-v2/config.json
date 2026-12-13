@@ -1,0 +1,17 @@
+{
+  "name": "eval-base-v2",
+  "created": "2026-12-05T01:25:08.810457",
+  "env": {
+    "python": "3.12.16",
+    "mlx_lm": "0.32.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "git_commit": "82213d3"
+  },
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "adapter_path": null,
+  "data": "data_v2/test.jsonl",
+  "n_examples": 150,
+  "max_turns": 4,
+  "max_tokens": 512,
+  "decoding": "greedy"
+}

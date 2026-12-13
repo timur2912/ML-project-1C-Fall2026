@@ -1,0 +1,33 @@
+{
+  "name": "train",
+  "env": {
+    "python": "3.12.16",
+    "mlx_lm": "0.32.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "git_commit": "6583c4c"
+  },
+  "lora": {
+    "model": "models/Qwen2.5-1.5B-Instruct",
+    "train": true,
+    "fine_tune_type": "lora",
+    "data": "data",
+    "mask_prompt": true,
+    "seed": 0,
+    "num_layers": 16,
+    "batch_size": 2,
+    "iters": 600,
+    "learning_rate": 0.0001,
+    "grad_checkpoint": true,
+    "max_seq_length": 2048,
+    "val_batches": 25,
+    "steps_per_report": 10,
+    "steps_per_eval": 50,
+    "save_every": 100,
+    "adapter_path": "adapters",
+    "lora_parameters": {
+      "rank": 16,
+      "scale": 32.0,
+      "dropout": 0.05
+    }
+  }
+}

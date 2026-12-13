@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+data/
+data_v*/
+runs/*/fused/
+fused_model/
+.DS_Store
+models/

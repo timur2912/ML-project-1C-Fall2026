@@ -1,0 +1,11 @@
+[project]
+name = "litetuning"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=2.6.0",
+    "langgraph>=1.2.25",
+    "matplotlib>=3.11.2",
+    "mlx-lm[train]>=0.32.2",
+    "pyyaml>=6.0.4",
+]
